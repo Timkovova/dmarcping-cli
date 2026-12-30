@@ -6,6 +6,11 @@
   "bin": {
     "dmarcping": "./bin/dmarcping.mjs"
   },
+  "files": [
+    "bin/",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
     "dmarc",
     "spf",
